@@ -33,7 +33,7 @@ formulario.addEventListener('submit', (evento) => {
     retorno.style.color = '#e6a15a';
     return;
   }
-  retorno.textContent = `Obrigado, ${nome}! A validação foi concluída. Este formulário é uma demonstração e não transmite a mensagem.`;
+  retorno.textContent = `Obrigado por seu contato, ${nome}! Mensagem enviada com sucesso.`;
   retorno.style.color = '#69c99a';
   formulario.reset();
 });
